@@ -11,6 +11,12 @@
 
 🏆 **3rd place, Startup track: Meta Global AI Developer Hackathon 2026** (built Oct 27 – Nov 4, announced Nov 9).
 
+> [!NOTE]
+> **This repository is archived (December 2026).** It is kept read-only as the record of ORCA's hackathon
+> submission: no further updates, and no new issues or pull requests. ORCA is now developed by IssueLab as a
+> product at **[orca.issuelab.co](https://orca.issuelab.co)**. The code here stays under the MIT licence, and you can
+> still clone it and [run it locally](#run-locally).
+
 [![Meta Global AI Developer Hackathon: 3rd place, Startup track](https://img.shields.io/badge/Meta_Global_AI_Hackathon-3rd_Place_%C2%B7_Startup_Track-7B2FBE?style=for-the-badge&logo=meta&logoColor=white&labelColor=555555)](docs/submission.md)
 [![Meta Model API: 5 Muse models](https://img.shields.io/badge/Meta_Model_API-5_Muse_Models-0668E1?style=for-the-badge&logo=meta&logoColor=white&labelColor=555555)](docs/architecture/08-ai-models-prompts-and-spend.md)
 [![Open weights: Muse Spark Open](https://img.shields.io/badge/Open_Weights-Muse_Spark_Open-FF6F61?style=for-the-badge&labelColor=555555)](docs/architecture/08-ai-models-prompts-and-spend.md#the-models)
@@ -649,6 +655,8 @@ detail is in [the roadmap](docs/architecture/20-decisions-limits-and-roadmap.md#
   ORCA compares what was installed with what was designed, and checks a fix against what is really there.
 - **Projects that last.** Sign-in and saved projects, so models, kept fixes and agent links survive a restart.
 
+This work continues in ORCA at [orca.issuelab.co](https://orca.issuelab.co), outside this repository.
+
 ## Deploy (public demo on Modal)
 
 One container serves the built web app and the API from the same origin
@@ -721,5 +729,5 @@ See [spikes/README.md](spikes/README.md).
 ORCA's own code: MIT (see LICENSE). Dependencies keep their own licences: IfcOpenShell (LGPL-3.0),
 web-ifc (MPL-2.0), three.js (MIT), React (MIT).
 
-The eight bundled synthetic demo models in `samples/` are also MIT, copyright IssueLab Inc.; their provenance and
+The eight bundled synthetic demo models in `samples/` are also MIT, copyright IssueLab Limited; their provenance and
 creation periods are recorded in [samples/README.md](samples/README.md) and [BUILT_DURING_HACKATHON.md](BUILT_DURING_HACKATHON.md).
