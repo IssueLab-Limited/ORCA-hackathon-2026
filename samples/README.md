@@ -1,7 +1,7 @@
 # Demo models
 
 These eight synthetic, IssueLab-owned models ship with ORCA under the repository's [MIT licence](../LICENSE),
-copyright 2026 IssueLab Inc. They contain no customer data. A normal clone includes them; no private access,
+copyright 2026 IssueLab Limited They contain no customer data. A normal clone includes them; no private access,
 separate download or Git LFS is required.
 
 ## Included files and provenance
